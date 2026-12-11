@@ -1,0 +1,8 @@
+# Windows 11 x64，Python 3.13.1。运行源码只需要标准库和自带的 tkinter。
+# 在本目录运行图形界面：python main.py
+# 命令行：python experiment.py all
+# 单项：python experiment.py bfs / dijkstra / astar / compare（每次选一项）
+# 复现其他地图：python experiment.py all --size 15 --seed 1
+# 单文件打包使用 PyInstaller 6.22.3。仅重新打包时需要安装。
+# python -m pip install pyinstaller==6.22.3
+# python -m PyInstaller --onefile --windowed --name 启发式搜索实验室 main.py
