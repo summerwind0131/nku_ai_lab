@@ -1,0 +1,2 @@
+# Tested with Python 3.13.1 on Windows 11.
+# Runtime uses only the Python standard library. The GUI requires tkinter (Tcl/Tk).
